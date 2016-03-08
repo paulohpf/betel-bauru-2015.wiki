@@ -7,7 +7,7 @@ O Arquivo 'api_betel.js' que se encontra em 'twentytwelve-chield/api_betel.js' c
 
 `valor(id, valor)`: Quando passado somente o `id` do objeto, será capturado o que estiver escrito no campo Input e quando passado junto o `valor` o campo será alterado.
 
-`valor_div(id, valor`: Quando passado somente o `id` do objeto, será capturado o código escrito dentro da `<div>código</div>` e quando passado junto o `valor` o código será alterado.
+`valor_div(id, valor)`: Quando passado somente o `id` do objeto, será capturado o código escrito dentro da `<div>código</div>` e quando passado junto o `valor` o código será alterado.
 
 `focus(id)`: A janela será levada ao objeto passado em `id` e se for campo `<input>` se tornará foco para edição automaticamente. 
 
